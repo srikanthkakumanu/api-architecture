@@ -30,7 +30,7 @@ This folder contains learning notes organized by topic. Start with a topic index
 
 - [Architecture Overview](architecture/overview.md)
 - [Architecture Styles](architecture/styles.md)
-- [Domain-Driven Design](architecture/domain-driven-design.md)
+- [Design Styles: DDD, FDD, Clean and Hexagonal](architecture/design-styles.md)
 - [Event-Driven Architecture](architecture/event-driven-architecture.md)
 - [Modular Monolith Architecture](architecture/modular-monolith.md)
 - [API Fundamentals](api/fundamentals.md)

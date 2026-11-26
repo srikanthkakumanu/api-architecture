@@ -135,7 +135,7 @@ flowchart TD
   - Isolates core business domain logic from external technologies, frameworks, and protocols.
   - Inbound ports (use cases) receive commands from REST or gRPC controllers.
   - Outbound ports (interfaces) abstract persistence, event publishing, and third-party APIs.
-- **Domain-Driven Design (DDD) Foundations**:
+- **Domain-Driven Design (DDD) Foundations** (see [Design Styles](design-styles.md) and the [`design-styles`](../../apps/design-styles/) project):
   - **Bounded Context**: Explicit linguistic and conceptual boundaries where a domain model applies.
   - **Aggregates and Entities**: Encapsulated state and business invariants that change together.
   - **Domain Events**: Explicit in-process notifications that communicate state transitions (e.g., `TodoCreatedEvent`).
@@ -317,6 +317,7 @@ graph LR
 | Project | Architectural Role | Key Technologies | Concepts Demonstrated |
 | :--- | :--- | :--- | :--- |
 | [`rest-spring`](../../apps/rest-spring/) | Resource-Oriented Web Service | Spring Boot 3, Spring JDBC, Flyway, PostgreSQL, Docker Compose, Gradle | • Layered architecture<br/>• RESTful resource design and validation (`jakarta.validation`)<br/>• Schema evolution via Flyway migrations<br/>• Containerized backing services (`docker-compose.yml`)<br/>• CI/CD pipeline definition (`Jenkinsfile`) |
+| [`design-styles`](../../apps/design-styles/) | Same Order use case in DDD, feature-driven, Clean, and Hexagonal styles | Spring Boot, Spring Data JPA, H2, Gradle | • Layered vs vertical-slice structure<br>• Dependency rule and ports/adapters<br>• See [Design Styles](design-styles.md) |
 | [`grpc`](../../apps/grpc/) | High-Performance RPC Communication Sample | Java, gRPC, Protocol Buffers (proto3), Netty | • Schema-first contract definition (`.proto`)<br/>• Automated stub and model compilation<br/>• Synchronous unary RPC execution over HTTP/2<br/>• In-process gRPC testing and stub lifecycle management |
 
 [Back to top](#top)

@@ -27,6 +27,7 @@ The topic guides establish the concepts, and the project folders provide runnabl
 | Project | Current Role | Learning Value |
 | --- | --- | --- |
 | `rest-spring` | Spring Boot REST TODO API | REST, layered architecture, validation, JDBC, Flyway, configuration |
+| `design-styles` | One Order use case in DDD, feature-driven, Clean, and Hexagonal styles | Layering vs vertical slices, dependency rule, ports and adapters; see [Design Styles](../architecture/design-styles.md) |
 | `grpc` | Java gRPC hello client/server | RPC, protobuf contracts, generated code, client/server tests |
 | `modular-monolith` | Spring Modulith clinic application | Business modules, controlled interfaces, architecture tests, full-stack integration |
 

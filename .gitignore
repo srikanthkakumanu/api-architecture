@@ -11,7 +11,9 @@ graphql-dgs
 .kotlin/
 bin/
 build/
-out/
+/out/
+apps/*/out/
+apps/*/*/out/
 target/
 *.class
 *.jar
